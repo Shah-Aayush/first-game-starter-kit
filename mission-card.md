@@ -1,6 +1,6 @@
 # Mission card
 
-**In one line:** (A rickshaw has no brakes, and you have to stop it.)
+**In one line:** (The queue at your chai stall keeps growing, and you have one kettle.)
 
 | Question | Your answer |
 |---|---|
